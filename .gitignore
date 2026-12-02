@@ -1,0 +1,13 @@
+.DS_Store
+.vscode/
+*.log
+*.zip
+*.pdf
+*.key
+*.pem
+.env
+.env.*
+db/
+incremental_db/
+output_files/
+simulation/
